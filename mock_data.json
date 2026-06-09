@@ -1,0 +1,37 @@
+{
+  "tableData": [
+    { "id": 1, "name": "Alice", "age": 30, "city": "New York" },
+    { "id": 2, "name": "Bob", "age": 25, "city": "San Francisco" },
+    { "id": 3, "name": "Charlie", "age": 35, "city": "London" },
+    { "id": 4, "name": "Diana", "age": 28, "city": "Berlin" }
+  ],
+  "chartConfig": {
+    "type": "bar",
+    "labels": ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu"],
+    "datasets": [
+      {
+        "label": "Vendite 2024",
+        "data": [120, 150, 180, 110, 90, 200]
+      },
+      {
+        "label": "Vendite 2025",
+        "data": [90, 110, 130, 140, 160, 180]
+      }
+    ]
+  },
+  "formSchema": [
+    { "name": "username", "type": "text", "label": "Username", "placeholder": "Inserisci username" },
+    { "name": "email", "type": "email", "label": "Email", "placeholder": "Inserisci email" },
+    { "name": "age", "type": "number", "label": "Età", "placeholder": "Inserisci età" },
+    { "name": "city", "type": "select", "label": "Città", "options": [
+      { "value": "ny", "label": "New York" },
+      { "value": "sf", "label": "San Francisco" },
+      { "value": "ldn", "label": "London" },
+      { "value": "ber", "label": "Berlin" }
+    ]},
+    { "name": "newsletter", "type": "checkbox", "label": "Iscriviti alla newsletter", "options": [
+      { "value": "yes", "label": "Sì, voglio ricevere aggiornamenti" }
+    ]},
+    { "name": "bio", "type": "textarea", "label": "Biografia", "placeholder": "Parla un po' di te" }
+  ]
+}
